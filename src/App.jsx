@@ -51,9 +51,16 @@ link.click();
 
 return (
 
-<div className="min-h-screen flex items-center justify-center bg-gradient-to-r from-indigo-500 via-purple-500 to-pink-500 p-4">
+<div className="relative min-h-screen flex items-center justify-center bg-slate-950 overflow-hidden p-4">
+  {/* Background Glow Effects */}
 
-<div className="w-full max-w-sm rounded-2xl shadow-2xl p-6 text-center bg-white/20 backdrop-blur-xl border border-white/30">
+  <div className="absolute top-0 left-0 w-72 h-72 bg-purple-500 rounded-full blur-3xl opacity-30 animate-pulse"></div>
+
+  <div className="absolute bottom-0 right-0 w-72 h-72 bg-indigo-500 rounded-full blur-3xl opacity-30 animate-pulse"></div>
+
+  <div className="absolute top-1/2 left-1/2 w-72 h-72 bg-pink-500 rounded-full blur-3xl opacity-20 animate-pulse"></div>
+
+<div className="relative w-full max-w-sm rounded-2xl shadow-2xl p-6 text-center bg-white/10 backdrop-blur-2xl border border-white/20">
 
 {/* PROFILE IMAGE */}
 
@@ -87,17 +94,17 @@ className="hidden"
 
 {/* NAME */}
 
-<h1 className="text-xl font-bold text-gray-900">
+<h1 className="text-xl font-bold text-white">
 Jokotoye Manoah
 </h1>
 
-<p className="text-gray-700 text-sm mb-4">
+<p className="text-gray-300 text-sm mb-4">
 Frontend Developer
 </p>
 
 {/* ABOUT */}
 
-<p className="text-gray-800 text-sm mb-4 leading-relaxed">
+<p className="text-gray-500 text-sm mb-4 leading-relaxed">
 Passionate frontend developer focused on building responsive,
 user-friendly web interfaces and continuously improving
 my skills through hands-on projects.
@@ -140,7 +147,7 @@ className="text-blue-600 text-3xl hover:scale-125 transition duration-300"
 <a
 href="https://x.com/JokotoyeM8840"
 target="_blank"
-className="text-gray-900 text-3xl hover:scale-125 transition duration-300"
+className="text-white text-3xl hover:scale-125 transition duration-300"
 >
 <FaXTwitter />
 </a>
@@ -148,7 +155,7 @@ className="text-gray-900 text-3xl hover:scale-125 transition duration-300"
 <a
 href="https://github.com/JM-19G"
 target="_blank"
-className="text-gray-900 text-3xl hover:scale-125 transition duration-300"
+className="text-white text-3xl hover:scale-125 transition duration-300"
 >
 <FaGithub />
 </a>
@@ -177,7 +184,7 @@ className="flex items-center justify-center gap-2 bg-gray-800 text-white px-4 py
 </a>
 
 
-<p className="text-xs text-gray-700 mt-6">
+<p className="text-xs text-gray-300 mt-6">
 © 2026 Jokotoye Manoah • Built with React & Tailwind
 </p>
 
