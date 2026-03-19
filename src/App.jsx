@@ -104,7 +104,7 @@ Frontend Developer
 
 {/* ABOUT */}
 
-<p className="text-gray-500 text-sm mb-4 leading-relaxed">
+<p className="text-gray-300 text-sm mb-4 leading-relaxed">
 Passionate frontend developer focused on building responsive,
 user-friendly web interfaces and continuously improving
 my skills through hands-on projects.
